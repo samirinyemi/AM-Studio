@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SplitType from 'split-type';
+import { LazyVideo } from '../components/LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -73,7 +74,7 @@ export const Project1: React.FC = () => {
         </div>
         
         <div className="w-full aspect-video overflow-hidden bg-brand-white/5 flex items-center justify-center">
-          <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+          <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
         </div>
       </div>
 
@@ -92,10 +93,10 @@ export const Project1: React.FC = () => {
       <section ref={el => { if (el) sectionsRef.current[1] = el; }} className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 mb-32">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="aspect-[4/5] overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="aspect-[4/5] overflow-hidden bg-brand-white/5 md:mt-24 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
@@ -114,14 +115,14 @@ export const Project1: React.FC = () => {
             </p>
           </div>
           <div className="lg:col-span-7 aspect-square overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
 
       {/* Section 4: Full Bleed Image */}
       <section ref={el => { if (el) sectionsRef.current[3] = el; }} className="w-full aspect-[21/9] overflow-hidden bg-brand-white/5 mb-32 flex items-center justify-center">
-        <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+        <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
       </section>
 
       {/* Section 5: Packaging */}
@@ -129,13 +130,13 @@ export const Project1: React.FC = () => {
         <h2 className="font-mono text-xs uppercase tracking-widest text-brand-white/50 mb-12 text-center">03 — Packaging & Materials</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="aspect-square overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="aspect-square overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="aspect-square overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
       </section>

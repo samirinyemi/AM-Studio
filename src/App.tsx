@@ -23,6 +23,10 @@ const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
+    // Refresh ScrollTrigger after a short delay to ensure DOM is updated
+    setTimeout(() => {
+      ScrollTrigger.refresh();
+    }, 100);
   }, [pathname]);
   return null;
 };

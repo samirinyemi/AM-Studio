@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import SplitType from 'split-type';
+import { LazyVideo } from '../components/LazyVideo';
 
 export const About: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -63,7 +64,7 @@ export const About: React.FC = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
           <div className="overflow-hidden aspect-[3/4] w-full bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="flex flex-col gap-8 text-brand-white/80 font-serif text-xl md:text-2xl leading-relaxed">
             <p ref={text1Ref}>

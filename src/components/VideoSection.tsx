@@ -3,6 +3,7 @@ import { Play } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import SplitType from 'split-type';
+import { LazyVideo } from './LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -53,7 +54,7 @@ export const VideoSection: React.FC = () => {
         ref={imgRef}
         className="absolute top-[-20%] left-0 w-full h-[140%] bg-brand-black flex items-center justify-center"
       >
-        <video 
+        <LazyVideo 
           src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c"
           autoPlay
           loop

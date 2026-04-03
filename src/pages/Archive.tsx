@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import SplitType from 'split-type';
+import { LazyVideo } from '../components/LazyVideo';
 
 export const Archive: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -43,7 +44,7 @@ export const Archive: React.FC = () => {
           {[1, 2, 3, 4, 5, 6].map((item) => (
             <div key={item} className="group flex flex-col">
               <div className="relative aspect-[4/5] w-full overflow-hidden bg-brand-white/5 mb-6 flex items-center justify-center">
-                <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+                <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
               </div>
               <div className="flex flex-col border-t border-brand-white/20 pt-4">
                 <div className="flex items-center justify-between mb-2">

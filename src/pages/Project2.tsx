@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SplitType from 'split-type';
+import { LazyVideo } from '../components/LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -86,7 +87,7 @@ export const Project2: React.FC = () => {
         </div>
 
         <div className="w-full aspect-[16/7] overflow-hidden bg-brand-white/5 flex items-center justify-center">
-          <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+          <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
         </div>
       </div>
 
@@ -105,13 +106,13 @@ export const Project2: React.FC = () => {
       <section ref={el => { if (el) sectionsRef.current[1] = el; }} className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 mb-32">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="aspect-[9/16] overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="aspect-[9/16] overflow-hidden bg-brand-white/5 md:mt-16 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="aspect-[9/16] overflow-hidden bg-brand-white/5 md:mt-32 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
@@ -120,7 +121,7 @@ export const Project2: React.FC = () => {
       <section ref={el => { if (el) sectionsRef.current[2] = el; }} className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 mb-32">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="order-2 lg:order-1 aspect-square overflow-hidden bg-brand-white/5 flex items-center justify-center">
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
           <div className="order-1 lg:order-2">
             <h2 className="font-mono text-xs uppercase tracking-widest text-brand-white/50 mb-8">02 — Design System</h2>
@@ -139,7 +140,7 @@ export const Project2: React.FC = () => {
       <section ref={el => { if (el) sectionsRef.current[3] = el; }} className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 mb-32">
         <h2 className="font-mono text-xs uppercase tracking-widest text-brand-white/50 mb-8 text-center">03 — The Pro Dashboard</h2>
         <div className="w-full aspect-video overflow-hidden bg-brand-white/5 flex items-center justify-center">
-          <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+          <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
         </div>
       </section>
 

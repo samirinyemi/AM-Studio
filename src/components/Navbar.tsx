@@ -20,9 +20,9 @@ export const Navbar: React.FC = () => {
   useEffect(() => {
     if (isOpen) {
       gsap.to('.menu-overlay', {
-        y: 0,
-        duration: 0.8,
-        ease: 'power3.inOut'
+        clipPath: 'circle(150% at 100% 0%)',
+        duration: 1,
+        ease: 'power4.inOut'
       });
 
       menuLinksRef.current.forEach((link, index) => {
@@ -35,9 +35,9 @@ export const Navbar: React.FC = () => {
       });
     } else {
       gsap.to('.menu-overlay', {
-        y: '-100%',
+        clipPath: 'circle(0% at 100% 0%)',
         duration: 0.8,
-        ease: 'power3.inOut'
+        ease: 'power4.inOut'
       });
     }
   }, [isOpen]);
@@ -81,7 +81,10 @@ export const Navbar: React.FC = () => {
       </nav>
 
       {/* Fullscreen Menu Overlay */}
-      <div className="menu-overlay fixed inset-0 z-40 flex -translate-y-full flex-col items-center justify-center bg-brand-black text-brand-white">
+      <div 
+        className="menu-overlay fixed inset-0 z-40 flex flex-col items-center justify-center bg-brand-black text-brand-white"
+        style={{ clipPath: 'circle(0% at 100% 0%)' }}
+      >
         <div className="flex flex-col items-center gap-8 text-center">
           {[
             { name: 'Home', path: '/' },

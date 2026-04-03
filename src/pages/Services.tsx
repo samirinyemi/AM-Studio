@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import SplitType from 'split-type';
 import { ArrowUpRight } from 'lucide-react';
+import { LazyVideo } from '../components/LazyVideo';
 
 const servicesList = [
   {
@@ -103,7 +104,7 @@ export const Services: React.FC = () => {
           {/* Right: Sticky Image Reveal (Desktop Only) */}
           <div className="hidden lg:block lg:col-span-5 relative">
             <div className="sticky top-40 w-full aspect-[4/5] overflow-hidden bg-brand-white/5 flex items-center justify-center">
-              <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+              <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
             </div>
           </div>
 

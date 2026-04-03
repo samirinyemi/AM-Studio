@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SplitType from 'split-type';
+import { LazyVideo } from './LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -111,9 +112,9 @@ export const Gallery: React.FC = () => {
       {/* Grid */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
         {projects.map((art, index) => (
-          <Link to={`/project/${parseInt(art.id)}`} key={art.id} ref={el => { if (el) cardsRef.current[index] = el; }} className="group flex flex-col block">
-            <div className="relative aspect-square w-full overflow-hidden bg-brand-white/5 mb-6 flex items-center justify-center">
-              <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+          <Link to={`/project/${parseInt(art.id)}`} key={art.id} ref={el => { if (el) cardsRef.current[index] = el; }} className="group flex flex-col block transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl hover:shadow-brand-white/5 rounded-xl p-4 -m-4">
+            <div className="relative aspect-square w-full overflow-hidden bg-brand-white/5 mb-6 flex items-center justify-center rounded-lg">
+              <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             </div>
             
             <div className="flex flex-col border-t border-brand-white/20 pt-4">

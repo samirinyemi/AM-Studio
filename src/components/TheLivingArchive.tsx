@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import SplitType from 'split-type';
+import { LazyVideo } from './LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -102,7 +103,7 @@ export const TheLivingArchive: React.FC = () => {
             ref={img1Ref}
             className="w-full aspect-square bg-brand-white/5 shadow-2xl flex items-center justify-center"
           >
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
         <div ref={img2WrapperRef} className="absolute -right-4 md:right-[15%] top-[5%] md:top-[10%] w-28 md:w-56">
@@ -110,7 +111,7 @@ export const TheLivingArchive: React.FC = () => {
             ref={img2Ref}
             className="w-full aspect-[3/2] bg-brand-white/5 shadow-2xl flex items-center justify-center"
           >
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
         <div ref={img3WrapperRef} className="absolute -bottom-8 md:bottom-[-10%] right-0 md:right-auto md:left-[35%] w-40 md:w-72">
@@ -118,7 +119,7 @@ export const TheLivingArchive: React.FC = () => {
             ref={img3Ref}
             className="w-full aspect-[3/4] bg-brand-white/5 shadow-2xl flex items-center justify-center"
           >
-            <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+            <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
           </div>
         </div>
       </div>

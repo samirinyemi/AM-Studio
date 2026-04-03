@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import SplitType from 'split-type';
 import ReactPlayer from 'react-player';
+import { LazyVideo } from './LazyVideo';
 
 export const Hero: React.FC = () => {
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -126,7 +127,7 @@ export const Hero: React.FC = () => {
         {/* Center Large Image */}
         <div className="flex justify-center md:justify-end lg:justify-center md:row-span-2 lg:row-span-1">
           <div className="overflow-hidden w-full md:max-w-md">
-            <video 
+            <LazyVideo 
               ref={img2Ref}
               src="https://cdn.cosmos.so/e787134e-a1e5-4cf8-86d4-f177b4b361d4.mp4"
               autoPlay
@@ -141,7 +142,7 @@ export const Hero: React.FC = () => {
         {/* Right Small Image */}
         <div className="flex flex-col items-start lg:items-end justify-between lg:justify-start gap-4 mt-8 md:mt-0 lg:mt-12 md:col-span-1 lg:col-span-1">
           <div className="overflow-hidden order-1 w-full md:w-auto">
-            <video 
+            <LazyVideo 
               ref={img3Ref}
               src="https://cdn.cosmos.so/5ac14ff6-8b4d-4cbf-bab9-908059a05d76.mp4"
               autoPlay

@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ArrowUpRight } from 'lucide-react';
 import SplitType from 'split-type';
+import { LazyVideo } from '../components/LazyVideo';
 
 export const Contact: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -63,7 +64,7 @@ export const Contact: React.FC = () => {
           
           <div className="flex flex-col gap-8">
             <div className="aspect-square w-full overflow-hidden bg-brand-white/5 flex items-center justify-center">
-              <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+              <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
             </div>
             <div className="font-mono text-xs uppercase tracking-widest text-brand-white/50">
               <p>London / Paris</p>

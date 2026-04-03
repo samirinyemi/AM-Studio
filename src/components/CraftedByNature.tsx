@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import SplitType from 'split-type';
+import { LazyVideo } from './LazyVideo';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -100,7 +101,7 @@ export const CraftedByNature: React.FC = () => {
               ref={imgRef}
               className="w-full h-[120%] bg-brand-white/5 flex items-center justify-center"
             >
-              <video src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
+              <LazyVideo src="https://drive.google.com/uc?export=download&id=14iQPu1U8tlxLWCngh3MrhuM7Zmrgqw4c" autoPlay loop muted playsInline className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
